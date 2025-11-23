@@ -1,0 +1,20 @@
+{
+  "users": [],
+  "products": [
+    {
+      "id": "p1",
+      "title": "IPTV",
+      "subtitle": "",
+      "price": "7.00",
+      "image": "assets/hero.jpg"
+    },
+    {
+      "id": "p2",
+      "title": "Caixa pix",
+      "subtitle": "",
+      "price": "1.00",
+      "image": "assets/hero.jpg"
+    }
+  ],
+  "orders": []
+}
